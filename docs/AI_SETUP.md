@@ -9,7 +9,7 @@ credentials out of the Expo bundle.
 
 ## Requirements
 
-- Node.js 22 and npm 11
+- The Node.js version in `.nvmrc` and npm 11
 - The iOS Simulator on the same Mac as the development server
 - An Anthropic or OpenAI API key
 
