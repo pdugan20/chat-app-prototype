@@ -338,7 +338,7 @@ test('the Node, npm, and local lint toolchain is deterministic', () => {
   );
 });
 
-test('Dependabot groups only patch and minor updates with bounded queues', () => {
+test('Dependabot groups only patch and minor updates and opens no version-update PRs (security-only tier, PAT-448)', () => {
   assert.equal(
     count(dependabot, /timezone:\s*['"]America\/Los_Angeles['"]/g),
     2
@@ -346,11 +346,11 @@ test('Dependabot groups only patch and minor updates with bounded queues', () =>
   assertDependabotCooldownPolicy(dependabot);
   assert.match(
     dependabot,
-    /package-ecosystem:\s*['"]npm['"][\s\S]*?open-pull-requests-limit:\s*5/
+    /package-ecosystem:\s*['"]npm['"][\s\S]*?open-pull-requests-limit:\s*0\b/
   );
   assert.match(
     dependabot,
-    /package-ecosystem:\s*['"]github-actions['"][\s\S]*?open-pull-requests-limit:\s*2/
+    /package-ecosystem:\s*['"]github-actions['"][\s\S]*?open-pull-requests-limit:\s*0\b/
   );
   assert.equal(
     count(
