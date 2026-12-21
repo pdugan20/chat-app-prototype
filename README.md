@@ -10,7 +10,7 @@ Apple Music recommendations. Storybook stories cover individual UI components.
 
 ## Getting Started
 
-Requires Node.js 22.22.2 or newer within Node 22, npm 11, and a Mac with Xcode
+Requires Node.js 26.15.1 or newer within Node 26, npm 11, and a Mac with Xcode
 and an iOS Simulator installed. Run `nvm use` to select the pinned Node version.
 
 ```bash

@@ -15,7 +15,7 @@ This is a comprehensive iMessage prototype built with React Native and Expo, fea
 ### Starting Development
 
 ```bash
-nvm use              # Select the pinned Node 22 toolchain
+nvm use              # Select the pinned Node 26 toolchain
 npm install          # Install dependencies
 npm start           # Start Expo development server
 npm run ios         # Run on iOS simulator
