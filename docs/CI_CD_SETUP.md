@@ -97,7 +97,7 @@ Main workflow that runs on all pushes and pull requests.
 - Parallel job execution
 - Artifact retention (7 days)
 - Actions pinned to reviewed commit SHAs
-- Node 22.18.0 and npm 11.5.2 verified before clean installs
+- Node 26.15.1 and npm 11.5.2 verified before clean installs
 - Read-only repository contents access; the optional same-repository bundle comment runs in a separate PR-write-only job without checking out contributor code
 
 ### 2. CodeQL Security Analysis (`codeql.yml`)

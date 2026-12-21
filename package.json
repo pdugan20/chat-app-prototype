@@ -2,7 +2,7 @@
   "name": "imessage-prototype",
   "version": "1.1.1",
   "engines": {
-    "node": ">=22.22.2 <23",
+    "node": ">=26.15.1 <27",
     "npm": "11.x"
   },
   "packageManager": "npm@11.5.2",
