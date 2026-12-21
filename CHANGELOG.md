@@ -1,3 +1,9 @@
+## [1.1.1](https://github.com/pdugan20/chat-app-prototype/compare/v1.1.0...v1.1.1) (2026-12-21)
+
+### Bug Fixes
+
+* **deps:** update cross-spawn to 7.1.2 ([#127](https://github.com/pdugan20/chat-app-prototype/issues/127)) ([61c1952](https://github.com/pdugan20/chat-app-prototype/commit/61c19529240ae666e359aec30325ffdf49378bd6))
+
 ## [1.1.0](https://github.com/pdugan20/chat-app-prototype/compare/v1.0.9...v1.1.0) (2026-11-06)
 
 ### Features
