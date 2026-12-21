@@ -109,6 +109,8 @@ function assertLeastPrivilegePermissions(text, file) {
     ['codeql.yml', ['security-events']],
     ['pr-lint.yml', []],
     ['release.yml', []],
+    // One issue per failing or missing scheduled workflow.
+    ['schedule-watch.yml', ['issues']],
   ]);
   const writableScopes = [
     ...text.matchAll(/^\s+([a-z][a-z-]*):\s*write\s*(?:#.*)?$/gm),
