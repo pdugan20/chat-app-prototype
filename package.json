@@ -14,6 +14,7 @@
     "format:check": "prettier --check .",
     "lint": "eslint .",
     "lint:fix": "eslint . --fix",
+    "typecheck": "node node_modules/typescript7/bin/tsc --noEmit --skipLibCheck",
     "test": "jest",
     "test:watch": "jest --watch",
     "test:coverage": "jest --coverage",
@@ -31,7 +32,7 @@
     "knip": "knip",
     "markdownlint": "markdownlint '**/*.md' --ignore node_modules --ignore CHANGELOG.md --ignore ios --ignore android",
     "doctor": "EXPO_OFFLINE=1 expo-doctor",
-    "verify": "actionlint && zizmor --offline --min-severity medium . && npm run test:automation-policy && npm run format:check && npm run lint && tsc --noEmit --skipLibCheck && npm run markdownlint && npm run knip && npm run test:ci && expo install --check && expo prebuild --platform ios --no-install --clean && expo export --platform ios",
+    "verify": "actionlint && zizmor --offline --min-severity medium . && npm run test:automation-policy && npm run format:check && npm run lint && npm run typecheck && npm run markdownlint && npm run knip && npm run test:ci && expo install --check && expo prebuild --platform ios --no-install --clean && expo export --platform ios",
     "test:storybook-boundary": "node --test scripts/storybook-boundary.test.mjs",
     "test:apple-token": "node --test scripts/generate-apple-music-token.test.mjs"
   },
@@ -123,7 +124,8 @@
     "react-dom": "19.2.3",
     "semantic-release": "^25.0.8",
     "storybook": "10.6.6",
-    "typescript": "~6.0.3"
+    "typescript": "~6.0.3",
+    "typescript7": "npm:typescript@^7.1.2"
   },
   "private": true,
   "overrides": {
