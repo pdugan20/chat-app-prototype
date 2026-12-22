@@ -27,9 +27,12 @@ npm run ios         # Run on iOS simulator
 npm run verify      # Run hygiene and CI checks, including iOS prebuild/export
 npm run lint        # Run ESLint with modern flat config
 npm run lint:fix    # Auto-fix ESLint issues
+npm run typecheck   # Type check with TypeScript 7
 npm run format      # Format code with Prettier
 npm run format:check # Check code formatting
 ```
+
+The `typescript7` package is TypeScript 7, which does the type check. `typescript` stays on 6, the version Expo SDK 57 expects and typescript-eslint needs. Use `npm run typecheck`, because both packages install a `tsc` command.
 
 Install `actionlint` and `zizmor` on your PATH before running `npm run verify`.
 

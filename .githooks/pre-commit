@@ -58,7 +58,7 @@ fi
 
 # Run TypeScript type check
 echo -e "${YELLOW}[INFO] Running TypeScript type check...${NC}"
-if ! npx tsc --noEmit --skipLibCheck; then
+if ! npm run --silent typecheck; then
     echo -e "${RED}[ERROR] TypeScript type errors found. Please fix them before committing.${NC}"
     exit 1
 fi
