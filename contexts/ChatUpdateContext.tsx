@@ -46,7 +46,7 @@ export const ChatUpdateProvider: React.FC<ChatUpdateProviderProps> = ({
 
   const clearUpdate = (chatId: string) => {
     setChatUpdates(prev => {
-      // eslint-disable-next-line @typescript-eslint/no-unused-vars
+      // oxlint-disable-next-line no-unused-vars
       const { [chatId]: _, ...rest } = prev;
       return rest;
     });

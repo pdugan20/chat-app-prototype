@@ -268,7 +268,7 @@ export const useSongData = ({
     };
 
     loadSongData();
-    // eslint-disable-next-line react-hooks/exhaustive-deps
+    // oxlint-disable-next-line react/exhaustive-deps
   }, [songId]); // Only re-run when songId changes - intentionally excluding props to prevent refetching
 
   // Handle prop changes without refetching from API
@@ -287,7 +287,7 @@ export const useSongData = ({
       };
       setSongData(updatedData);
     }
-    // eslint-disable-next-line react-hooks/exhaustive-deps
+    // oxlint-disable-next-line react/exhaustive-deps
   }, [
     propSongTitle,
     propArtistName,

@@ -41,10 +41,10 @@ jobs:
       - name: Validate automation policy
         run: npm run test:automation-policy
 
-      - name: Prettier Check
+      - name: Oxfmt Check
         run: npm run format:check
 
-      - name: ESLint
+      - name: Oxlint
         run: npm run lint
 
       - name: TypeScript Check

@@ -1,7 +1,6 @@
 {
-  "$schema": "https://unpkg.com/knip@5/schema.json",
+  "$schema": "https://unpkg.com/knip@6/schema.json",
   "entry": ["App.tsx", "scripts/*.{js,ts}"],
-  "ignore": [".rnstorybook/storybook.requires.ts"],
   "ignoreDependencies": [
     "babel-loader",
     "@semantic-release/commit-analyzer",
@@ -10,10 +9,7 @@
     "@semantic-release/release-notes-generator",
     "conventional-changelog-conventionalcommits",
     "expo-updates",
-    "@eslint/js",
-    "@expo/metro-config",
     "babel-preset-expo",
-    "metro-minify-terser",
     "lint-staged"
   ],
   "ignoreBinaries": ["actionlint", "zizmor"]
