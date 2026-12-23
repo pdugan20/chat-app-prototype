@@ -37,8 +37,8 @@ credentials outside the mobile bundle. For music recommendations, see
 npm start              # Expo dev server
 npm run ios            # Build and run on iOS
 npm run ai-proxy       # Loopback AI proxy for Simulator
-npm run lint           # ESLint
-npm run format:check   # Prettier check
+npm run lint           # Oxlint
+npm run format:check   # Oxfmt check
 npm test               # Jest tests
 npm run test:ci        # AI proxy tests and Jest with coverage
 npm run sb:ios         # Start Expo with Storybook enabled on iOS

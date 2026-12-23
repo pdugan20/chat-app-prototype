@@ -25,14 +25,14 @@ npm run ios         # Run on iOS simulator
 
 ```bash
 npm run verify      # Run hygiene and CI checks, including iOS prebuild/export
-npm run lint        # Run ESLint with modern flat config
-npm run lint:fix    # Auto-fix ESLint issues
+npm run lint        # Run Oxlint with modern flat config
+npm run lint:fix    # Auto-fix Oxlint issues
 npm run typecheck   # Type check with TypeScript 7
-npm run format      # Format code with Prettier
+npm run format      # Format code with Oxfmt
 npm run format:check # Check code formatting
 ```
 
-The `typescript7` package is TypeScript 7, which does the type check. `typescript` stays on 6, the version Expo SDK 57 expects and typescript-eslint needs. Use `npm run typecheck`, because both packages install a `tsc` command.
+TypeScript is 7, ahead of the version Expo SDK 57 expects, so `expo.install.exclude` in `package.json` keeps Expo from asking for 6.
 
 Install `actionlint` and `zizmor` on your PATH before running `npm run verify`.
 
@@ -53,7 +53,7 @@ npm run test:ci       # Run tests in CI mode
 npm run setup-hooks  # Setup pre-commit and pre-push hooks
 ```
 
-Pre-commit runs: Prettier, ESLint, TypeScript, Expo checks, Gitleaks (if installed)
+Pre-commit runs: Oxfmt, Oxlint, TypeScript, Expo checks, Gitleaks (if installed)
 Pre-push runs: Full test suite
 
 ### Building
@@ -152,7 +152,7 @@ Tests run automatically in:
 
 Comprehensive GitHub Actions pipeline with 4 main jobs:
 
-1. **Code Quality** - ESLint, Prettier, TypeScript checks
+1. **Code Quality** - Oxlint, Oxfmt, TypeScript checks
 2. **Unit Tests** - Jest suite + coverage reporting
 3. **Build Validation** - Expo checks, iOS prebuild, bundle analysis
 4. **Automated Releases** - Semantic versioning + CHANGELOG generation

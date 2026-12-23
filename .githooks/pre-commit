@@ -49,7 +49,7 @@ else
     echo -e "${YELLOW}Skipping secret scanning...${NC}"
 fi
 
-# Run lint-staged (Prettier + ESLint + markdownlint on staged files only)
+# Run lint-staged (Oxlint + Oxfmt + markdownlint on staged files only)
 echo -e "${YELLOW}[INFO] Running lint-staged...${NC}"
 if ! npx lint-staged; then
     echo -e "${RED}[ERROR] lint-staged found issues. Please fix them before committing.${NC}"

@@ -8,7 +8,7 @@ The project now has a robust CI/CD pipeline with:
 
 - Automated testing with Jest
 - Security scanning (GitHub-native secret scanning + push protection, CodeQL, Dependabot)
-- Code quality checks (ESLint, Prettier, TypeScript)
+- Code quality checks (Oxlint, Oxfmt, TypeScript)
 - Build validation and bundle size monitoring
 - Automated versioning with semantic-release
 - Optimized caching for faster builds
@@ -22,8 +22,8 @@ The project now has a robust CI/CD pipeline with:
 Runs on every commit to catch issues early:
 
 - **Secret scanning** with Gitleaks (prevents API keys from being committed)
-- **Format check** with Prettier
-- **Lint check** with ESLint
+- **Format check** with Oxfmt
+- **Lint check** with Oxlint
 - **Type check** with TypeScript
 - **Expo compatibility check**
 
@@ -70,8 +70,8 @@ Main workflow that runs on all pushes and pull requests.
 **Jobs:**
 
 1. **Code Quality**
-   - Prettier format check
-   - ESLint
+   - Oxfmt format check
+   - Oxlint
    - TypeScript type check
    - TypeScript strict check (non-blocking)
 

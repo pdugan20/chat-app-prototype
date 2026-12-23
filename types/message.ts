@@ -54,7 +54,7 @@ export interface AppleMusicMessage extends BaseMessage {
   };
 }
 
-export interface ImageMessage extends BaseMessage {
+interface ImageMessage extends BaseMessage {
   type: 'image';
   text: string; // fallback text
   imageUrl: string;
@@ -63,7 +63,7 @@ export interface ImageMessage extends BaseMessage {
   height?: number;
 }
 
-export interface VideoMessage extends BaseMessage {
+interface VideoMessage extends BaseMessage {
   type: 'video';
   text: string; // fallback text
   videoUrl: string;
@@ -71,7 +71,7 @@ export interface VideoMessage extends BaseMessage {
   duration: number;
 }
 
-export interface LocationMessage extends BaseMessage {
+interface LocationMessage extends BaseMessage {
   type: 'location';
   text: string; // fallback text
   latitude: number;
@@ -79,7 +79,7 @@ export interface LocationMessage extends BaseMessage {
   locationName?: string;
 }
 
-export interface ContactMessage extends BaseMessage {
+interface ContactMessage extends BaseMessage {
   type: 'contact';
   text: string; // fallback text
   contactName: string;
