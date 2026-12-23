@@ -3,3 +3,48 @@
 # Codex applies this file only when this repository's folder is trusted in ~/.codex/config.toml.
 [mcp_servers.mobilebuildmcp]
 enabled = true
+
+# Load only the plugins this project uses. Connections such as Linear and GitHub stay available.
+[plugins._default]
+enabled = false
+
+[plugins."coderabbit@openai-curated-remote"]
+enabled = true
+
+[plugins."cloud-environment@openai-curated-remote"]
+enabled = true
+
+[plugins."plugin-management@openai-curated-remote"]
+enabled = true
+
+[plugins."visualize@openai-curated-remote"]
+enabled = true
+
+[plugins."expo@claude-plugins-official"]
+enabled = true
+
+# Mobbin
+[plugins."app-69fdb9081018819193707354f21b366e@openai-curated-remote"]
+enabled = true
+
+[plugins."product-design@openai-curated-remote"]
+enabled = true
+
+[plugins."openai-developers@openai-curated-remote"]
+enabled = true
+
+# Local skill groups. A machine without them ignores these.
+[plugins."every-project@skill-groups"]
+enabled = true
+
+[plugins."apple-builds@skill-groups"]
+enabled = true
+
+[plugins."interface@skill-groups"]
+enabled = true
+
+[plugins."motion-rules@skill-groups"]
+enabled = true
+
+[plugins."mobile-performance@skill-groups"]
+enabled = true
