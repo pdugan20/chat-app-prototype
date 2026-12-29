@@ -256,7 +256,7 @@ test('every external action is pinned to an immutable commit', () => {
 });
 
 test('the Node, npm, and local lint toolchain is deterministic', () => {
-  assert.equal(pkg.packageManager, 'npm@11.5.2');
+  assert.equal(pkg.packageManager, 'npm@11.21.3');
   assert.equal(read('.nvmrc').trim(), '26.15.1');
   assert.equal(pkg.engines?.node, '>=26.15.1 <27');
   assert.equal(pkg.engines?.npm, '11.x');
@@ -278,14 +278,14 @@ test('the Node, npm, and local lint toolchain is deterministic', () => {
       `${file} must select Node 26.15.1 before every npm ci`
     );
     assert.equal(
-      count(text, /run:\s*npm install --global npm@11\.5\.2/g),
+      count(text, /run:\s*npm install --global npm@11\.21\.3/g),
       installCount,
-      `${file} must install npm 11.5.2 before every npm ci`
+      `${file} must install npm 11.21.3 before every npm ci`
     );
     assert.equal(
-      count(text, /run:\s*test "\$\(npm --version\)" = "11\.5\.2"/g),
+      count(text, /run:\s*test "\$\(npm --version\)" = "11\.21\.3"/g),
       installCount,
-      `${file} must verify npm 11.5.2 before every npm ci`
+      `${file} must verify npm 11.21.3 before every npm ci`
     );
 
     for (const install of installs) {
@@ -295,10 +295,10 @@ test('the Node, npm, and local lint toolchain is deterministic', () => {
       const jobPrefix = prefix.slice(jobStart);
       const nodeIndex = jobPrefix.lastIndexOf("node-version: '26.15.1'");
       const npmIndex = jobPrefix.lastIndexOf(
-        'run: npm install --global npm@11.5.2'
+        'run: npm install --global npm@11.21.3'
       );
       const verifyIndex = jobPrefix.lastIndexOf(
-        'run: test "$(npm --version)" = "11.5.2"'
+        'run: test "$(npm --version)" = "11.21.3"'
       );
 
       assert.ok(

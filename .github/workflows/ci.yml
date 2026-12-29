@@ -29,11 +29,11 @@ jobs:
           node-version: '26.15.1'
           cache: 'npm'
 
-      - name: Install npm 11.5.2
-        run: npm install --global npm@11.5.2
+      - name: Install npm 11.21.3
+        run: npm install --global npm@11.21.3
 
       - name: Verify npm version
-        run: test "$(npm --version)" = "11.5.2"
+        run: test "$(npm --version)" = "11.21.3"
 
       - name: Install dependencies
         run: npm ci
@@ -72,11 +72,11 @@ jobs:
           node-version: '26.15.1'
           cache: 'npm'
 
-      - name: Install npm 11.5.2
-        run: npm install --global npm@11.5.2
+      - name: Install npm 11.21.3
+        run: npm install --global npm@11.21.3
 
       - name: Verify npm version
-        run: test "$(npm --version)" = "11.5.2"
+        run: test "$(npm --version)" = "11.21.3"
 
       - name: Install dependencies
         run: npm ci
@@ -118,11 +118,11 @@ jobs:
           node-version: '26.15.1'
           cache: 'npm'
 
-      - name: Install npm 11.5.2
-        run: npm install --global npm@11.5.2
+      - name: Install npm 11.21.3
+        run: npm install --global npm@11.21.3
 
       - name: Verify npm version
-        run: test "$(npm --version)" = "11.5.2"
+        run: test "$(npm --version)" = "11.21.3"
 
       - name: Setup Expo
         uses: expo/expo-github-action@c7b66a9c327a43a8fa7c0158e7f30d6040d2481e # v8
